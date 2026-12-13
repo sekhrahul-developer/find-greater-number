@@ -1,0 +1,22 @@
+.numberDiv{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+  display: block;
+   margin: 20px auto;
+   justify-content: space-between;
+}
+input{
+    color: rgb(114, 124, 255);
+    background-color: rgb(241, 241, 241);
+    border-radius: 5px;
+    border-color:rgb(241,241,241) ;
+}
+button{
+   display: block;
+   margin: 20px auto;
+}
+body{
+    text-align: center;
+    gap: 50px;
+}
